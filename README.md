@@ -27,6 +27,3 @@ NetPractice/
     └── icons/
         └── icon.png
 ```
-
----
-
