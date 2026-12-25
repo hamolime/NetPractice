@@ -30,7 +30,3 @@ NetPractice/
 
 ---
 
-## طريقة التشغيل
-
-1. ضع ملفات الأسئلة داخل `data/`، وملفات خط **Cairo** داخل `assets/fonts/`، وملف الأيقونة داخل `assets/icons/icon.png`.
-2. افتح `index.html` في المتصفح أو شغّله عبر سيرفر محلي مثل Live Server.
